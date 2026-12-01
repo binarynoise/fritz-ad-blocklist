@@ -8,7 +8,6 @@
 51.la
 6sc.co
 a-ads.com
-aaxads.com
 abtasty.com
 acuityplatform.com
 ad-delivery.net
@@ -45,6 +44,7 @@ adswizz.com
 adthrive.com
 adtng.com
 advertising.com
+adview.com
 adzerk.net
 affec.tv
 agkn.com
@@ -58,13 +58,11 @@ appboycdn.com
 applovin.com
 appsflyer.com
 aralego.com
-aswpsdkus.com
 at-o.net
 awin1.com
 awstrack.me
 axonix.com
 ay.delivery
-ayads.co
 bfmio.com
 bidr.io
 bidswitch.net
@@ -95,6 +93,7 @@ crashlytics.com
 crazyegg.com
 criteo.com
 criteo.net
+crsspxl.com
 crwdcntrl.net
 cxense.com
 de17a.com
@@ -120,6 +119,7 @@ exoclick.com
 exponea.com
 eyeota.net
 fastclick.net
+fhvfd.com
 flashtalking.com
 fpjs.io
 fullstory.com
@@ -147,6 +147,7 @@ inmobi.com
 inner-active.mobi
 innovid.com
 insightexpressai.com
+inspectlet.com
 intergi.com
 iperceptions.com
 ipredictive.com
@@ -157,6 +158,8 @@ kameleoon.eu
 kargo.com
 kickoffo.site
 klclick.com
+klclick1.com
+knorex.com
 kueezrtb.com
 lazybumblebee.com
 leadinfo.net
@@ -173,7 +176,6 @@ luckyorange.com
 lytics.io
 marketingcloudapis.com
 marketo.com
-matheranalytics.com
 mathtag.com
 media.net
 media6degrees.com
@@ -208,9 +210,9 @@ opoxv.com
 optimizely.com
 orbsrv.com
 outbrain.com
+owneriq.net
 p-n.io
 p7cloud.net
-paa-reporting-advertising.amazon
 parsely.com
 pemsrv.com
 permutive.com
@@ -224,6 +226,7 @@ prf.hn
 pro-market.net
 pub.network
 pubnative.net
+pushengage.com
 pushub.net
 pxf.io
 quantcount.com
@@ -234,7 +237,6 @@ revcontent.com
 richaudience.com
 rlcdn.com
 rqtrk.eu
-rs6.net
 rtmark.net
 rubiconproject.com
 sail-horizon.com
@@ -260,13 +262,12 @@ stackadapt.com
 statcounter.com
 stickyadstv.com
 storygize.net
-superawesome.tv
+sumome.com
 supersonicads.com
 t.co
 taboola.com
 tagcommander.com
 tapad.com
-tapjoy.com
 tappx.com
 teads.tv
 tealiumiq.com
@@ -277,7 +278,6 @@ tradedoubler.com
 trafficjunky.net
 treasuredata.com
 tremorhub.com
-trendmd.com
 tribalfusion.com
 triptease.io
 trkn.us
@@ -291,18 +291,16 @@ unruly.co
 unrulymedia.com
 vertamedia.com
 viglink.com
-visiblemeasures.com
 vungle.com
 w55c.net
 webcontentassessor.com
 weborama.fr
+wisepops.com
 xdrig.com
 xg4ken.com
-xiti.com
 yadro.ru
 yg5sjx5kzy.com
 yieldlab.net
 yieldmo.com
-yieldoptimizer.com
 zdbb.net
 zemanta.com
